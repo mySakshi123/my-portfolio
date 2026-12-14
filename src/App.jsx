@@ -96,7 +96,7 @@ function App() {
         <div className="sidebar-bottom">
           <div className="sidebar-socials">
             <a
-              href="https://github.com/SakshiBhosale04"
+              href="https://github.com/mySakshi123?tab=repositories"
               target="_blank"
               rel="noreferrer"
             >
